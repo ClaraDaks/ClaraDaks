@@ -65,7 +65,7 @@ I like finding real-world problems and having fun building creative, innovative 
 An investor-profile "second opinion" tool where every figure is computed in code and each LLM sentence is validated before display.
 `Python` `FastAPI` `AWS Lambda` `Amazon Bedrock` `React` (Datathon 2026)
 
-### 🎮 Brick-by-Brick: real-time multiplayer strategy game
+### 🎮 [Brick-by-Brick](https://github.com/ClaraDaks/Brick-by-Brick): real-time multiplayer strategy game
 Turn-based multiplayer game with synchronized shared state, deployed on AWS EC2 for up to 100 concurrent players, with 80% test coverage.
 `Angular` `NestJS` `WebSockets` `AWS`
 
